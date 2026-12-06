@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en" class="lenis lenis-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raffa Sonel Beckam — Cloud DevOps Engineer (AWS & Azure)</title>
+  <meta name="description" content="Portfolio of Raffa Sonel Beckam, Grade 11 student from Bandar Lampung aspiring to be a Cloud DevOps Engineer specializing in AWS and Azure." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Starry Space Canvas -->
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="hero-radial-glow" aria-hidden="true"></div>
+
+  <!-- Floating Pill Navbar -->
+  <header class="navbar-wrap" id="navbar">
+    <nav class="pill-navbar" aria-label="Primary Navigation">
+      <a href="#home" class="nav-link active" data-i18n="nav.home">Home</a>
+      <a href="#about" class="nav-link" data-i18n="nav.about">About</a>
+      <a href="#experiences" class="nav-link" data-i18n="nav.experiences">Experiences</a>
+      <a href="#projects" class="nav-link" data-i18n="nav.projects">Projects</a>
+      <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
+
+      <span class="nav-divider" aria-hidden="true"></span>
+
+      <button id="langToggle" class="lang-toggle" type="button" aria-label="Switch Language">
+        <span class="lang-opt active" data-lang="en">EN</span>
+        <span class="lang-sep">/</span>
+        <span class="lang-opt" data-lang="id">ID</span>
+      </button>
+
+      <button id="mobileMenuBtn" class="mobile-menu-btn" type="button" aria-label="Toggle Menu" aria-expanded="false">
+        <i data-lucide="menu"></i>
+      </button>
+    </nav>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#home" class="mobile-link" data-i18n="nav.home">Home</a>
+      <a href="#about" class="mobile-link" data-i18n="nav.about">About</a>
+      <a href="#experiences" class="mobile-link" data-i18n="nav.experiences">Experiences</a>
+      <a href="#projects" class="mobile-link" data-i18n="nav.projects">Projects</a>
+      <a href="#contact" class="mobile-link" data-i18n="nav.contact">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HOME SECTION -->
+    <section id="home" class="section hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-title gs-hero">
+            <span data-i18n="hero.welcome">Hi! This is</span>
+            <span class="gold-gradient">Raffa Sonel Beckam</span>
+          </h1>
+
+          <div class="typing-line gs-hero">
+            <span id="typingText">Cloud DevOps Engineer</span><span class="typing-cursor">|</span>
+          </div>
+
+          <p class="hero-desc gs-hero" data-i18n="hero.desc">
+            Grade 11 student based in Bandar Lampung, Indonesia. Aspiring Cloud DevOps Engineer focusing on AWS (Primary) & Azure (Secondary), crafting resilient infrastructure with Terraform, Docker, Kubernetes, and Cloudflare.
+          </p>
+
+          <div class="hero-cta-group gs-hero">
+            <a href="#about" class="btn btn-gold">
+              <span data-i18n="hero.ctaAbout">About Me</span>
+              <i data-lucide="arrow-down"></i>
+            </a>
+            <a href="#contact" class="btn btn-dark">
+              <span data-i18n="hero.ctaContact">Contact Me</span>
+              <i data-lucide="send"></i>
+            </a>
+          </div>
+
+          <div class="find-me-row gs-hero">
+            <span class="find-me-label" data-i18n="hero.findMe">FIND ME</span>
+            <div class="find-me-icons">
+              <a href="https://github.com/RayonzCraftz" target="_blank" rel="noopener noreferrer" class="icon-circle" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              </a>
+              <a href="https://www.instagram.com/raffa_sonel_beckam?cnvx=MW85cTRxZGhkMm9ieQ==" target="_blank" rel="noopener noreferrer" class="icon-circle" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/raffa-sonel-beckam-87b104395" target="_blank" rel="noopener noreferrer" class="icon-circle" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Hanging 3D Lanyard ID Card (Raised & Enlarged) -->
+        <div class="hero-lanyard-col gs-hero-visual">
+          <div class="lanyard-rig" id="lanyardRig">
+            <div class="lanyard-strap">
+              <div class="strap-text">CLOUD DEVOPS • NAXO STUDIO •</div>
+            </div>
+            <div class="lanyard-clip"></div>
+
+            <div class="id-card" id="idCard">
+              <div class="id-card-top">
+                <span class="id-chip">AWS • AZURE</span>
+                <span class="id-year">2026</span>
+              </div>
+
+              <div class="id-title-vert">CLOUD DEVOPS</div>
+
+              <div class="id-photo-wrap" id="heroPhotoSlot">
+                <img src="assets/hero-tie.jpg" alt="Raffa Sonel Beckam" />
+              </div>
+
+              <div class="id-card-footer">
+                <div class="id-name-tag">RAFFA SONEL BECKAM</div>
+                <div class="id-sub-tag" data-i18n="hero.cardRole">Cloud DevOps Engineer</div>
+                <div class="id-bottom-bar">
+                  <span>FOUNDER HAXO STUDIO</span>
+                  <span class="gold-text">BANDAR LAMPUNG</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT SECTION (Left: Grade 11 Bio + View Projects | Center: Photo | Right: Clean Categorized Tech Stack) -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <h2 class="centered-title gs-reveal" data-i18n="about.heading">About Me</h2>
+
+        <div class="about-three-col">
+          <!-- Left: Bio + View Projects -->
+          <div class="about-left-bio gs-reveal">
+            <p class="about-bio" data-i18n="about.bio1">
+              I'm a Grade 11 student living in Bandar Lampung, Lampung Province, with a clear ambition: becoming a professional Cloud DevOps Engineer specializing in AWS (Primary) and Microsoft Azure (Secondary).
+            </p>
+            <p class="about-bio" data-i18n="about.bio2">
+              Since 2024, I have been active in server support, cloud infrastructure, and development—founding Naxo Studio and contributing to NexusStudio, NexusCloud, Yuiichi Cloud, and MizuNetwork.
+            </p>
+            <a href="#experiences" class="btn btn-gold btn-sm">
+              <span data-i18n="about.ctaExp">View Experiences</span>
+              <i data-lucide="arrow-down"></i>
+            </a>
+          </div>
+
+          <!-- Center: Clean Portrait Slot -->
+          <div class="about-center gs-reveal">
+            <div class="about-portrait-frame" id="aboutPhotoSlot">
+              <img src="assets/about-selfie.jpg" alt="Raffa Sonel Beckam" />
+            </div>
+          </div>
+
+          <!-- Right: Clean Categorized Tech Stack Card (Not crowded!) -->
+          <div class="glass-card about-stack-card gs-reveal">
+            <h3 class="stack-card-title" data-i18n="about.stackTitle">Tech Stack</h3>
+
+            <div class="stack-group">
+              <span class="stack-group-label" data-i18n="about.catCloud">Cloud Platforms</span>
+              <div class="stack-clean-row">
+                <span class="stack-chip primary-chip">
+                  <i data-lucide="cloud"></i> AWS <small>(Primary)</small>
+                </span>
+                <span class="stack-chip">
+                  <i data-lucide="server"></i> Azure <small>(Second)</small>
+                </span>
+              </div>
+            </div>
+
+            <div class="stack-group">
+              <span class="stack-group-label" data-i18n="about.catAuto">Automation & Infra</span>
+              <div class="stack-clean-row">
+                <span class="stack-chip"><i data-lucide="container"></i> Docker</span>
+                <span class="stack-chip"><i data-lucide="globe"></i> Cloudflare</span>
+              </div>
+            </div>
+
+            <div class="stack-group">
+              <span class="stack-group-label" data-i18n="about.catTools">Version Control & OS</span>
+              <div class="stack-clean-row">
+                <span class="stack-chip">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                  GitHub
+                </span>
+                <span class="stack-chip"><i data-lucide="git-branch"></i> Git</span>
+                <span class="stack-chip"><i data-lucide="terminal"></i> Linux</span>
+              </div>
+            </div>
+
+            <div class="stack-group">
+              <span class="stack-group-label" data-i18n="about.catLang">Programming</span>
+              <div class="stack-clean-row">
+                <span class="stack-chip primary-chip"><i data-lucide="terminal-square"></i> Python</span>
+                <span class="stack-chip"><i data-lucide="file-code"></i> HTML</span>
+                <span class="stack-chip"><i data-lucide="palette"></i> CSS</span>
+                <span class="stack-chip"><i data-lucide="braces"></i> JavaScript</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Stat Cards (Larger text for clear readability) -->
+        <div class="stats-cards-grid">
+          <div class="stat-box gs-stat">
+            <div class="stat-box-head">
+              <i data-lucide="folder-git-2" class="gold-text"></i>
+              <span class="stat-big">5<span class="gold-text">+</span></span>
+            </div>
+            <span class="stat-box-title">PROJECTS</span>
+            <span class="stat-box-sub" data-i18n="about.statProjSub">Cloud & Web Works Built</span>
+          </div>
+
+          <div class="stat-box gs-stat">
+            <div class="stat-box-head">
+              <i data-lucide="server" class="gold-text"></i>
+              <span class="stat-big">3<span class="gold-text">+</span></span>
+            </div>
+            <span class="stat-box-title">EXPERIENCE</span>
+            <span class="stat-box-sub" data-i18n="about.statExpSub">Years in Cloud & Dev</span>
+          </div>
+
+          <div class="stat-box gs-stat">
+            <div class="stat-box-head">
+              <i data-lucide="cloud" class="gold-text"></i>
+              <span class="stat-big">2</span>
+            </div>
+            <span class="stat-box-title">PLATFORMS</span>
+            <span class="stat-box-sub">AWS (Primary) & Azure (Second)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EXPERIENCES SECTION (6 Cards with Lightning Hover Effect) -->
+    <section id="experiences" class="section experiences-section">
+      <div class="container">
+        <h2 class="centered-title gs-reveal" data-i18n="exp.heading">Experiences</h2>
+
+        <div class="exp-cards-grid">
+          <article class="glass-card exp-card lightning-card gs-exp">
+            <div class="exp-card-top">
+              <div class="exp-icon-box"><i data-lucide="crown"></i></div>
+              <span class="exp-pill active-pill" data-i18n="exp.active">Active</span>
+            </div>
+            <span class="exp-year">2026 — <span data-i18n="exp.present">Present</span></span>
+            <h3 class="exp-role" data-i18n="exp.xavier.role">Haxo Studio</h3>
+            <span class="exp-company">FOUNDER</span>
+            <p class="exp-desc" data-i18n="exp.xavier.desc">
+              Founded Haxo Studio to lead Marketplace of Digital Products about Website Development, Domain Selling, and App Premium.
+            </p>
+          </article>
+
+          <article class="glass-card exp-card lightning-card gs-exp">
+            <div class="exp-card-top">
+              <div class="exp-icon-box"><i data-lucide="code-2"></i></div>
+              <span class="exp-pill active-pill" data-i18n="exp.active">Active</span>
+            </div>
+            <span class="exp-year">2026 — <span data-i18n="exp.present">Present</span></span>
+            <h3 class="exp-role" data-i18n="exp.nexusStudio.role">NexusStudio</h3>
+            <span class="exp-company">MANAGER</span>
+            <p class="exp-desc" data-i18n="exp.nexusStudio.desc">
+              Managing Studio of NexusGroup for selling server services, cloud hosting packages, digital products, and overseeing daily client order fulfillment.
+            </p>
+          </article>
+
+          <article class="glass-card exp-card lightning-card gs-exp">
+            <div class="exp-card-top">
+              <div class="exp-icon-box"><i data-lucide="shield-check"></i></div>
+              <span class="exp-pill">3 <span data-i18n="exp.years">Years</span></span>
+            </div>
+            <span class="exp-year">2024 — 2026</span>
+            <h3 class="exp-role" data-i18n="exp.nexusCloud.role">NexusCloud</h3>
+            <span class="exp-company">Server Support</span>
+            <p class="exp-desc" data-i18n="exp.nexusCloud.desc">
+              Handled problem of client's server operations, troubleshooting, Cloudflare DNS routing, and technical support for 3 years.
+            </p>
+          </article>
+
+          <article class="glass-card exp-card lightning-card gs-exp">
+            <div class="exp-card-top">
+              <div class="exp-icon-box"><i data-lucide="headphones"></i></div>
+              <span class="exp-pill">6 Months</span>
+            </div>
+            <span class="exp-year">2024</span>
+            <h3 class="exp-role" data-i18n="exp.yuiichi.role">Yuiichi Cloud</h3>
+            <span class="exp-company">Server Support</span>
+            <p class="exp-desc" data-i18n="exp.yuiichi.desc">
+              Provided dedicated server support, diagnosed hosting and network issues, assisted clients with configuration, and maintained stable server uptime.
+            </p>
+          </article>
+
+          <article class="glass-card exp-card lightning-card gs-exp">
+            <div class="exp-card-top">
+              <div class="exp-icon-box"><i data-lucide="terminal"></i></div>
+              <span class="exp-pill">1 Year</span>
+            </div>
+            <span class="exp-year">2024</span>
+            <h3 class="exp-role" data-i18n="exp.mizu.role">MizuNetwork</h3>
+            <span class="exp-company">Developer</span>
+            <p class="exp-desc" data-i18n="exp.mizu.desc">
+              Developed infrastructure of Cloud (Azure), Created VPS, Configured Ubuntu 20.04, Installed pterodactyl panel & node, as well as maintaining infra.
+            </p>
+          </article>
+
+          <!-- 6th Card: What's the next?? -->
+          <article class="glass-card exp-card lightning-card next-card gs-exp">
+            <div class="exp-card-top">
+              <div class="exp-icon-box"><i data-lucide="sparkles"></i></div>
+              <span class="exp-pill future-pill" data-i18n="exp.future">Future</span>
+            </div>
+            <span class="exp-year">2027+</span>
+            <h3 class="exp-role gold-text" data-i18n="exp.next.company">Next Cloud Milestone</h3>
+            <span class="exp-company" data-i18n="exp.next.role">What's the next??</span>
+            <p class="exp-desc" data-i18n="exp.next.desc">
+              Aiming for AWS & Azure certifications, enterprise DevOps engineering, and building larger cloud-native systems.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROJECTS SECTION (5+ Projects Showcase Only) -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <h2 class="centered-title gs-reveal" data-i18n="projects.heading">Projects</h2>
+
+        <div class="projects-card-grid">
+          <article class="glass-card project-card lightning-card gs-proj">
+            <div class="project-thumb">
+              <img src="assets/project-1.jpg?v=2" alt="Personal Portfolio Website" />
+            </div>
+            <div class="project-body">
+              <h3 data-i18n="projects.t1">Personal Portfolio Web</h3>
+              <p data-i18n="projects.p1">Black & luxury gold portfolio website featuring GSAP animations, Lenis smooth scroll, and EN/ID bilingual support.</p>
+              <span class="project-tag">HTML • CSS • JS • GSAP</span>
+              <a href="https://portofolio.raffasonelbeckam.web.id" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm full-width project-btn">
+                <span data-i18n="projects.viewBtn">View The Project</span>
+                <i data-lucide="arrow-up-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="glass-card project-card lightning-card gs-proj">
+            <div class="project-thumb">
+              <img src="assets/funcode-preview.png" alt="FunCode Interactive Coding Platform" />
+            </div>
+            <div class="project-body">
+              <h3 data-i18n="projects.t2">FunCode Learning Web</h3>
+              <p data-i18n="projects.p2">Interactive coding adventure platform for beginners to learn HTML & CSS through guided missions and star rewards.</p>
+              <span class="project-tag">HTML • CSS • JavaScript</span>
+              <a href="https://github.com/RayonzCraftz/FunCode" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm full-width project-btn">
+                <span data-i18n="projects.viewBtn">View The Project</span>
+                <i data-lucide="arrow-up-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="glass-card project-card lightning-card gs-proj">
+            <div class="project-thumb private-thumb">
+              <i data-lucide="lock"></i>
+              <span>(Private Project)</span>
+            </div>
+            <div class="project-body">
+              <h3>Haxo Studio Web</h3>
+              <p data-i18n="projects.p3">Official marketplace & web platform for Haxo Studio offering website development, domain services, and digital products.</p>
+              <span class="project-tag">Private • Haxo Studio</span>
+              <button type="button" class="btn btn-disabled btn-sm full-width project-btn" disabled aria-disabled="true">
+                <i data-lucide="lock"></i>
+                <span data-i18n="projects.viewBtn">View The Project</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CONTACT SECTION (Get in Touch + Clean Info Card) -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <h2 class="centered-title gs-reveal" data-i18n="contact.heading">Contact Me</h2>
+
+        <div class="contact-two-col gs-reveal">
+          <!-- Left: Get in Touch Form -->
+          <div class="glass-card contact-card">
+            <h3 data-i18n="contact.formTitle">Get in Touch</h3>
+            <p class="card-sub" data-i18n="contact.desc">
+              Have a cloud project, collaboration, or question? Send a direct message below.
+            </p>
+
+            <form class="contact-form" id="contactForm">
+              <div class="input-icon-group">
+                <i data-lucide="user"></i>
+                <input type="text" id="name" required data-i18n-placeholder="contact.namePh" placeholder="Your Name" />
+              </div>
+              <div class="input-icon-group">
+                <i data-lucide="mail"></i>
+                <input type="email" id="email" required data-i18n-placeholder="contact.emailPh" placeholder="Email Address" />
+              </div>
+              <div class="input-icon-group textarea-group">
+                <i data-lucide="message-square"></i>
+                <textarea id="message" rows="4" required data-i18n-placeholder="contact.msgPh" placeholder="Your Message..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-gold full-width">
+                <i data-lucide="send"></i>
+                <span data-i18n="contact.send">Send Message</span>
+              </button>
+              <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <!-- Right: Direct Info & Availability Card -->
+          <div class="glass-card contact-info-card">
+            <h3 data-i18n="contact.infoTitle">Direct Information</h3>
+            <p class="card-sub" data-i18n="contact.infoSub">
+              Always open to connect with fellow engineers, studios, and cloud teams.
+            </p>
+
+            <div class="info-rows">
+              <div class="info-row">
+                <div class="info-icon"><i data-lucide="user-check"></i></div>
+                <div>
+                  <span class="info-label" data-i18n="contact.lblName">Name</span>
+                  <span class="info-val">Raffa Sonel Beckam</span>
+                </div>
+              </div>
+
+              <div class="info-row">
+                <div class="info-icon"><i data-lucide="map-pin"></i></div>
+                <div>
+                  <span class="info-label" data-i18n="contact.lblLoc">Location</span>
+                  <span class="info-val">Bandar Lampung, Provinsi Lampung</span>
+                </div>
+              </div>
+
+              <div class="info-row">
+                <div class="info-icon"><i data-lucide="cloud"></i></div>
+                <div>
+                  <span class="info-label" data-i18n="contact.lblFocus">Specialization</span>
+                  <span class="info-val">Cloud DevOps (AWS & Azure)</span>
+                </div>
+              </div>
+
+              <div class="info-row">
+                <div class="info-icon"><i data-lucide="mail"></i></div>
+                <div>
+                  <span class="info-label">Email</span>
+                  <span class="info-val">contact@raffasonelbeckam.web.id</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Clean Footer (No Navigation Column, Fixed Connect Icons) -->
+      <footer class="site-footer">
+        <div class="container footer-clean-top">
+          <div class="footer-brand">
+            <strong>Raffa Sonel Beckam<span class="gold-text">.</span></strong>
+            <p data-i18n="footer.desc">Aspiring Cloud DevOps Engineer building resilient infrastructure from Bandar Lampung.</p>
+          </div>
+
+          <div class="footer-connect">
+            <span class="footer-heading" data-i18n="footer.connect">CONNECT</span>
+            <div class="find-me-icons">
+              <a href="https://github.com/RayonzCraftz" target="_blank" rel="noopener noreferrer" class="icon-circle" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              </a>
+              <a href="https://www.instagram.com/raffa_sonel_beckam?cnvx=MW85cTRxZGhkMm9ieQ==" target="_blank" rel="noopener noreferrer" class="icon-circle" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/raffa-sonel-beckam-87b104395" target="_blank" rel="noopener noreferrer" class="icon-circle" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="container footer-bottom">
+          <span>&copy; 2026 Raffa Sonel Beckam — Naxo Studio.</span>
+          <a href="#home" class="back-top-btn">
+            <span data-i18n="footer.top">Back to Top</span>
+            <i data-lucide="arrow-up"></i>
+          </a>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
